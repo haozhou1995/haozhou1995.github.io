@@ -8,16 +8,13 @@ redirect_from:
 ---
 
 
-I am currently a Senior Research Engineer at Samsung Research America. I was previously a Postdoctoral Researcher at the School of Computer Science, McGill University, Canada, supervised by [Dr. Xue (Steve) Liu](https://cs.mcgill.ca/~xueliu/site/intro.html). I completed my PhD degree at University of Ottawa, Canada, from 2019 to 2023, and my supervisor is [Dr. Melike Erol-Kantarci](https://www.site.uottawa.ca/~merolka2/). Before that, I completed my B.Eng. in Huazhong University of Sci. and Tech. in 2016, and M.Eng. in Tianjin University in 2019, China. 
+I am a Senior Research Engineer at Samsung Research America (Standards and Mobility Innovation Lab), working on AI for autonomous network management. Previously, I was a Postdoctoral Researcher at the School of Computer Science, McGill University, working with [Dr. Xue (Steve) Liu](https://cs.mcgill.ca/~xueliu/site/intro.html). I received my Ph.D. from the University of Ottawa in 2023 under the supervision of [Dr. Melike Erol-Kantarci](https://www.site.uottawa.ca/~merolka2/), my M.Eng. from Tianjin University in 2018, and my B.Eng. from Huazhong University of Science and Technology in 2016.
 
 About My Research 
 ======
-My research focuses on the intersection between AI/ML and networked systems, especially for 5G/6G, network securities, and energy trading. 
-I am dedicated to developing novel AI/ML techniques for network problems, including resource allocation, computational task offloading, energy efficiency, and network security with intelligent attacks and defence. 
-I am also interested in large language model (LLM)-enabled communication networks, i.e., retrieval augmented generation (RAG) for network-LLM, using LLMs for explainable network decision-making, and deploying LLMs at the network edge and cloud.
+My research lies at the intersection of AI and networked systems. My current work focuses on large language models (LLMs) and AI agents for telecom networks, including LLM-based root cause analysis, telecom knowledge graphs and retrieval-augmented generation (RAG), intent-driven networks, and memory for LLM agents. Earlier, I worked on reinforcement learning for 5G/6G and Open RAN optimization (e.g., energy efficiency, traffic steering, and network slicing) and for smart grid energy management.
 
-I have published over 50 peer-reviewed papers in IEEE journals and flagship conferences. One of my papers received the **Best Paper Award at the 2023 IEEE ICC conference** (one of 16 papers from 2778 submissions), which is one of the flagship conferences in communication society. 
-I also received the **2023 IEEE ComSoc CSIM TC Best Journal Paper Award** for my contributions to transfer learning-enabled network slicing. My PhD Thesis entitled “ML-Based Optimization of Large-Scale Systems: Case Study in Smart Microgrids and 5G RAN” won the 2023 Faculty of Engineering’s **Best Doctoral Thesis Award** at University of Ottawa (1st position among all PhD graduates of the engineering faculty in 2023). From 2026 Apr, I join the editoral board of **IEEE Open Journal of the Communications Society** as an associate editor.  
+I have published over 50 peer-reviewed papers in IEEE journals, flagship conferences, and ICLR, with 2,800+ citations, and I was listed among the Stanford/Elsevier World's Top 2% Scientists (2026). My work has received the **2023 IEEE ICC Best Paper Award** (one of 16 out of 2,778 submissions), the **2023 IEEE ComSoc CSIM TC Best Journal Paper Award**, and the University of Ottawa's **2023 Best Doctoral Thesis Award** in Engineering (ranked 1st among all engineering Ph.D. graduates). I serve as an Associate Editor of the **IEEE Open Journal of the Communications Society**.
 
 News and Updates 
 ======
